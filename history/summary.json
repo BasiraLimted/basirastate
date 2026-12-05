@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.basira.app.ico",
     "slug": "basira-app",
     "status": "down",
-    "uptime": "20.84%",
+    "uptime": "20.83%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "43.47%",
-    "time": 708,
+    "uptimeYear": "43.28%",
+    "time": 710,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 679,
+    "timeYear": 680,
     "dailyMinutesDown": {
       "2025-12-31": 64,
       "2026-01-03": 157,
@@ -22,7 +22,8 @@
       "2026-03-20": 119,
       "2026-04-25": 45,
       "2026-04-26": 652,
-      "2026-12-04": 703,
+      "2026-12-05": 288,
+      "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
@@ -237,18 +238,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/stage.market.basira.app.ico",
     "slug": "basira-stage-app",
     "status": "down",
-    "uptime": "6.53%",
+    "uptime": "6.52%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 253,
+    "time": 255,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-04": 703,
+      "2026-12-05": 288,
+      "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
@@ -611,8 +613,7 @@
       "2025-12-09": 1440,
       "2025-12-08": 1440,
       "2025-12-07": 1440,
-      "2025-12-06": 1440,
-      "2025-12-05": 1440
+      "2025-12-06": 1440
     }
   },
   {
@@ -621,18 +622,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/market.basira.app.ico",
     "slug": "market-basira",
     "status": "down",
-    "uptime": "6.55%",
+    "uptime": "6.54%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 234,
+    "time": 237,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-04": 703,
+      "2026-12-05": 288,
+      "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
@@ -995,8 +997,7 @@
       "2025-12-09": 1440,
       "2025-12-08": 1440,
       "2025-12-07": 1440,
-      "2025-12-06": 1440,
-      "2025-12-05": 1440
+      "2025-12-06": 1440
     }
   },
   {
@@ -1005,18 +1006,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.basira.app.ico",
     "slug": "live-api",
     "status": "down",
-    "uptime": "9.91%",
+    "uptime": "9.90%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 336,
+    "time": 338,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 369,
     "dailyMinutesDown": {
-      "2026-12-04": 703,
+      "2026-12-05": 288,
+      "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
@@ -1379,8 +1381,7 @@
       "2025-12-09": 1440,
       "2025-12-08": 1440,
       "2025-12-07": 1440,
-      "2025-12-06": 1440,
-      "2025-12-05": 1440
+      "2025-12-06": 1440
     }
   },
   {
@@ -1394,13 +1395,14 @@
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 223,
+    "time": 228,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-04": 703,
+      "2026-12-05": 288,
+      "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
@@ -1763,8 +1765,7 @@
       "2025-12-09": 1440,
       "2025-12-08": 1440,
       "2025-12-07": 1440,
-      "2025-12-06": 1440,
-      "2025-12-05": 1440
+      "2025-12-06": 1440
     }
   }
 ]
